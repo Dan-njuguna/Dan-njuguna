@@ -19,7 +19,7 @@ Python · Go · SQL · PostgreSQL · Docker · Linux · Cloud · Data Pipelines 
 ### Daily Wisdom
 
 <!-- QUOTE_START -->
-> High thoughts must have high language. — Aristophanes
+> My definition of success is control. — Kenneth Branagh
 <!-- QUOTE_END -->
 
 ## Contact
