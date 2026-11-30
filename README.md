@@ -19,7 +19,7 @@ Python · Go · SQL · PostgreSQL · Docker · Linux · Cloud · Data Pipelines 
 ### Daily Wisdom
 
 <!-- QUOTE_START -->
-> My definition of success is control. — Kenneth Branagh
+> One never does wrong by doing right. — Norman Vincent Peale
 <!-- QUOTE_END -->
 
 ## Contact
