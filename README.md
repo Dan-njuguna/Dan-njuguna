@@ -19,7 +19,7 @@ Python · Go · SQL · PostgreSQL · Docker · Linux · Cloud · Data Pipelines 
 ### Daily Wisdom
 
 <!-- QUOTE_START -->
-> One never does wrong by doing right. — Norman Vincent Peale
+> He who knows how to wait need make no concessions. — Sigmund Freud
 <!-- QUOTE_END -->
 
 ## Contact
