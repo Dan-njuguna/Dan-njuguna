@@ -19,7 +19,7 @@ Python · Go · SQL · PostgreSQL · Docker · Linux · Cloud · Data Pipelines 
 ### Daily Wisdom
 
 <!-- QUOTE_START -->
-> He who knows how to wait need make no concessions. — Sigmund Freud
+> Absurdity is the ecstasy of intellectualism. — Criss Jami
 <!-- QUOTE_END -->
 
 ## Contact
