@@ -19,7 +19,7 @@ Python · Go · SQL · PostgreSQL · Docker · Linux · Cloud · Data Pipelines 
 ### Daily Wisdom
 
 <!-- QUOTE_START -->
-> Absurdity is the ecstasy of intellectualism. — Criss Jami
+> The greatest value of a picture is when it forces us to notice what we never expected to see. — John Tukey
 <!-- QUOTE_END -->
 
 ## Contact
