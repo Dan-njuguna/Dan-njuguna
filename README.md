@@ -19,7 +19,7 @@ Python · Go · SQL · PostgreSQL · Docker · Linux · Cloud · Data Pipelines 
 ### Daily Wisdom
 
 <!-- QUOTE_START -->
-> He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all. — Miguel de Cervantes
+> From morning till night, we should never rely on a single thing. — Huang Po
 <!-- QUOTE_END -->
 
 ## Contact
