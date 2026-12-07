@@ -19,7 +19,7 @@ Python · Go · SQL · PostgreSQL · Docker · Linux · Cloud · Data Pipelines 
 ### Daily Wisdom
 
 <!-- QUOTE_START -->
-> A leader leads by example, not by force. — Sun Tzu
+> The salvation of the world lies in the human heart. — Vaclav Havel
 <!-- QUOTE_END -->
 
 ## Contact
