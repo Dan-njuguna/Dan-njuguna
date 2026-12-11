@@ -19,7 +19,7 @@ Python · Go · SQL · PostgreSQL · Docker · Linux · Cloud · Data Pipelines 
 ### Daily Wisdom
 
 <!-- QUOTE_START -->
-> It's much better to do good in a way that no one knows anything about it. — Leo Tolstoy
+> Nothing is really work unless you would rather be doing something else. — James Matthew Barrie
 <!-- QUOTE_END -->
 
 ## Contact
