@@ -19,7 +19,7 @@ Python · Go · SQL · PostgreSQL · Docker · Linux · Cloud · Data Pipelines 
 ### Daily Wisdom
 
 <!-- QUOTE_START -->
-> To become what you are not, behave as you do not. — T.S. Eliot
+> A goal is a dream with a deadline. — Napoleon Hill
 <!-- QUOTE_END -->
 
 ## Contact
