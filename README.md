@@ -19,7 +19,7 @@ Python · Go · SQL · PostgreSQL · Docker · Linux · Cloud · Data Pipelines 
 ### Daily Wisdom
 
 <!-- QUOTE_START -->
-> A dream you dream alone is only a dream. A dream you dream together is reality. — Yoko Ono
+> Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy. — Robert Kiyosaki
 <!-- QUOTE_END -->
 
 ## Contact
