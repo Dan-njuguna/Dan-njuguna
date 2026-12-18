@@ -19,7 +19,7 @@ Python · Go · SQL · PostgreSQL · Docker · Linux · Cloud · Data Pipelines 
 ### Daily Wisdom
 
 <!-- QUOTE_START -->
-> Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy. — Robert Kiyosaki
+> Start the day with love, spend the day with love, fill the day with love and end the day with love. — Sathya Sai Baba
 <!-- QUOTE_END -->
 
 ## Contact
