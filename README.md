@@ -19,7 +19,7 @@ Python · Go · SQL · PostgreSQL · Docker · Linux · Cloud · Data Pipelines 
 ### Daily Wisdom
 
 <!-- QUOTE_START -->
-> Others have seen what is and asked why. I have seen what could be and asked why not — Pablo Picasso
+> Health is the greatest of all possessions. — Jonathan Swift
 <!-- QUOTE_END -->
 
 ## Contact
