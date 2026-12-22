@@ -19,7 +19,7 @@ Python · Go · SQL · PostgreSQL · Docker · Linux · Cloud · Data Pipelines 
 ### Daily Wisdom
 
 <!-- QUOTE_START -->
-> We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop. — Mother Teresa
+> Facts are the enemy of truth. — Miguel de Cervantes
 <!-- QUOTE_END -->
 
 ## Contact
