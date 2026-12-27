@@ -19,7 +19,7 @@ Python · Go · SQL · PostgreSQL · Docker · Linux · Cloud · Data Pipelines 
 ### Daily Wisdom
 
 <!-- QUOTE_START -->
-> Preoccupied with a single leaf you won't see the tree. — Unknown
+> It's your life-but only if you make it so. — Eleanor Roosevelt
 <!-- QUOTE_END -->
 
 ## Contact
