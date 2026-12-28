@@ -19,7 +19,7 @@ Python · Go · SQL · PostgreSQL · Docker · Linux · Cloud · Data Pipelines 
 ### Daily Wisdom
 
 <!-- QUOTE_START -->
-> It's your life-but only if you make it so. — Eleanor Roosevelt
+> It is the power of thought that gives man power over nature. — Hans Christian Andersen
 <!-- QUOTE_END -->
 
 ## Contact
