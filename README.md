@@ -19,7 +19,7 @@ Python · Go · SQL · PostgreSQL · Docker · Linux · Cloud · Data Pipelines 
 ### Daily Wisdom
 
 <!-- QUOTE_START -->
-> The difference between winning and losing is most often not quitting. — Walt Disney
+> Failure is feedback. Learn from it and move on. — Jack Butcher
 <!-- QUOTE_END -->
 
 ## Contact
